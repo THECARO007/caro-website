@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://caro.duconmang.io.vn/sitemap.xml
