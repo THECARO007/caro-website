@@ -20,6 +20,16 @@
         if (!el[key]) el[key] = el.getAttribute(name);
         el.setAttribute(name, lang === 'en' ? el.getAttribute('data-en-' + name) : el[key]);
       }
+    // The film has captions in the picture, so each language has its own file. Same timing: carry on from the same second.
+    for (const film of document.querySelectorAll('video[data-en-src]')) {
+      film.vi ??= film.getAttribute('src');
+      const src = lang === 'en' ? film.dataset.enSrc : film.vi;
+      if (film.getAttribute('src') === src) continue;
+      const at = film.currentTime, playing = !film.paused;
+      if (at) film.preload = 'metadata';
+      film.src = src;
+      if (at) film.addEventListener('loadedmetadata', () => { film.currentTime = at; if (playing) film.play().catch(() => {}); }, { once: true });
+    }
   };
 
   addEventListener('DOMContentLoaded', () => {
