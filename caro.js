@@ -41,6 +41,10 @@
     addEventListener('click', e => { if (!menu.contains(e.target)) menu.open = false; });
     addEventListener('keydown', e => { if (e.key === 'Escape' && menu.open) { menu.open = false; menu.firstElementChild.focus(); } });
 
+    // A link to a question also opens it.
+    const open = () => { const d = location.hash && document.getElementById(location.hash.slice(1)); if (d?.matches('details')) { d.open = true; d.scrollIntoView(); } };
+    addEventListener('hashchange', open); open();
+
     const printer = document.getElementById('prn');
     if (printer) {
       const print = () => { printer.classList.remove('play'); void printer.offsetWidth; printer.classList.add('play'); };
