@@ -134,6 +134,9 @@ ul{padding:0;margin:24px 0 0;list-style:none}li{padding:11px 0;border-top:1px so
 .duong .co,.duong .moi{border-color:#3fd69a}.duong .co:before{background:#3fd69a;border-color:#3fd69a}.duong .moi:before{background:#ff4f2b;border-color:#ff4f2b;box-shadow:0 0 0 6px #ff4f2b44}
 .duong b{font-size:21px;letter-spacing:-.01em}.duong em{font-style:normal;font-weight:700;color:#7fe6bc}.duong .moi em{color:#ff9a73}.duong .lam em{color:#ffcf6b}.duong li>span{color:#dccfc9;font-size:16px}
 
+/* điện thoại cũ: ý tưởng */
+.peg{background:#cfdde6}.peg .two p:first-child{margin-top:4px}.peg .film2{margin-top:clamp(30px,4vw,52px)}
+
 /* homelab */
 .lab{background-color:#e8dcc6}.lab .two{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:center}
 .lab dl{margin-top:26px}.lab dt{font-weight:700;font-size:18px}.lab dd{margin:2px 0 16px}
@@ -179,7 +182,7 @@ table{width:100%;border-collapse:collapse;margin-top:26px;font-size:16px}th,td{t
 .steps ol{grid-template-columns:minmax(0,1fr);gap:40px;max-width:600px}.steps li:nth-child(n){margin-top:0}
 .warn{grid-template-columns:minmax(0,1fr)}.who{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .away{grid-template-columns:minmax(0,1fr)}.away .txt{padding:var(--air) var(--ox) 36px}.away>img{height:auto;aspect-ratio:16/10}
-.faq .two,.priv .two,.cine .two,.copy .two{gap:22px}.fan{max-width:620px;margin:auto}}
+.faq .two,.priv .two,.cine .two,.copy .two,.peg .two{gap:22px}.fan{max-width:620px;margin:auto}}
 @media(max-width:700px){.hero .bg{aspect-ratio:1;object-fit:cover;object-position:50% 100%}.plans{grid-template-columns:minmax(0,1fr)}
 table,tbody,tr,th,td{display:block;width:auto!important}thead{display:none}tr{border-top:1px solid var(--line);padding:14px 0}tbody th,td{border:0;padding:0 0 3px}td:nth-child(2){font-weight:600;color:#8f2a10}}
 @media(max-width:900px){.loi{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.duong ol{grid-template-columns:minmax(0,1fr)}.duong li{border-top:0;border-left:3px solid #4a3a35;padding:0 0 26px 24px}.duong li:before{left:-10px;top:4px}.duong li:last-child{border-color:transparent}}
